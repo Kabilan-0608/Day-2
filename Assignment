@@ -1,0 +1,17 @@
+Primitive data types
+primitive data type store basic single values such as integer,float,characters.
+Common primitive data type 
+int/integer - store whole numbers EX:67,86
+float/double/decimal -store decimal number EX: 75.5,87.2
+char- stores fixed length characters EX: 'A'
+boolean - store true or false EX: true 
+Non-primitive data types 
+store complex or multiple values such as arrays,object and large data files
+Array- stores multiple values of the same type Ex:{80,85,90}
+Struct/record-group of different datatype Ex: student details (id,name,marks)
+Object- complex data stored as an object (used min object-oriented database)
+
+Datatype is chosen because 500 is a whole number without decimals, and integer datatype efficiently stores whole numbers.
+500 is a whole number (no decimal point)
+Ex : int number = 500;
+  
